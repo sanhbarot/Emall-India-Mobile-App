@@ -1,0 +1,8 @@
+{
+  "name": "eMall India",
+  "description": "Premium shopping companion for eMall India, with categories, automated cart, order history, and an AI-powered personal shopping assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
